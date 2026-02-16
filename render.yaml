@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: discord-ticket-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python ticket_shop_bot_hosted.py
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
